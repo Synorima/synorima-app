@@ -8,7 +8,7 @@
 
 [Website](https://synorima.com) · [Τι νέο / Changelog](CHANGELOG.md) · [Versions (JSON)](releases.json)
 
-**Current version: 1.0.0**
+**Current version: 1.0.1**
 
 </div>
 
