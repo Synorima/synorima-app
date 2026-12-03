@@ -2,6 +2,37 @@
     "$comment": "Public list of SYNORIMA versions. Installations read it (plain GET) to learn of a newer version; the sha256 must match the package of the private release. Notes are in Greek, in customer language.",
     "versions": [
         {
+            "version": "1.0.1",
+            "date": "2026-12-03",
+            "security": false,
+            "migrations": true,
+            "summary": "Νέα, ενιαία εμφάνιση για όλα τα email, με λογότυπο, και ειδοποιήσεις ασφαλείας για τον λογαριασμό σας.",
+            "added": [
+                {
+                    "text": "Email όταν αλλάζει ο κωδικός σας ή η επαλήθευση σε δύο βήματα, ώστε να καταλαβαίνετε αμέσως μια αλλαγή που δεν κάνατε εσείς.",
+                    "audience": "all"
+                },
+                {
+                    "text": "Λογότυπο του οργανισμού στα email του: ο διαχειριστής το ανεβάζει από τη σελίδα «Email οργανισμού».",
+                    "audience": "staff"
+                }
+            ],
+            "improved": [
+                {
+                    "text": "Όλα τα email έχουν πλέον την ίδια, ευανάγνωστη εμφάνιση, με λογότυπο, κουμπί για την κύρια ενέργεια και απλό κείμενο για κάθε πρόγραμμα email.",
+                    "audience": "all"
+                }
+            ],
+            "fixed": [
+                {
+                    "text": "Το email επαναφοράς κωδικού είναι πλέον εξ ολοκλήρου στα ελληνικά.",
+                    "audience": "all"
+                }
+            ],
+            "package": "synorima-1.0.1.zip",
+            "sha256": "9b8ab1c98d49569532301dccdf040caadb5bd606f60f22d459112b290287c76f"
+        },
+        {
             "version": "1.0.0",
             "date": "2026-12-03",
             "security": false,
