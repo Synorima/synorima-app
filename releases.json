@@ -2,6 +2,43 @@
     "$comment": "Public list of SYNORIMA versions. Installations read it (plain GET) to learn of a newer version; the sha256 must match the package of the private release. Notes are in Greek, in customer language.",
     "versions": [
         {
+            "version": "1.1.0",
+            "date": "2026-12-04",
+            "security": false,
+            "migrations": true,
+            "summary": "Τα κείμενα των email αλλάζουν πλέον από το διαχειριστικό, με προεπισκόπηση και δοκιμαστική αποστολή. Προστέθηκαν υπογραφή, ιστορικό αποστολών και έλεγχος παράδοσης.",
+            "added": [
+                {
+                    "text": "Αλλαγή κειμένων email από τη σελίδα «Email οργανισμού» → «Κείμενα και υπογραφή», με προεπισκόπηση, δοκιμαστική αποστολή, επαναφορά και ιστορικό αλλαγών.",
+                    "audience": "staff"
+                },
+                {
+                    "text": "Υπογραφή του οργανισμού στο τέλος κάθε email του, π.χ. επωνυμία, διεύθυνση και τηλέφωνο.",
+                    "audience": "staff"
+                },
+                {
+                    "text": "Ιστορικό αποστολών email των τελευταίων 90 ημερών, χωρίς το περιεχόμενο των μηνυμάτων.",
+                    "audience": "staff"
+                },
+                {
+                    "text": "Έλεγχος SPF, DKIM και DMARC για τη διεύθυνση αποστολέα, με οδηγίες, ώστε τα email να μην πηγαίνουν στα ανεπιθύμητα.",
+                    "audience": "staff"
+                },
+                {
+                    "text": "Επαναποστολή πρόσκλησης με νέο σύνδεσμο, ακόμη κι αν η προηγούμενη έληξε.",
+                    "audience": "staff"
+                },
+                {
+                    "text": "Email καλωσορίσματος για νέους λογαριασμούς και ενημέρωση όταν γίνεται δεκτή μια πρόσκληση που στείλατε.",
+                    "audience": "all"
+                }
+            ],
+            "improved": [],
+            "fixed": [],
+            "package": "synorima-1.1.0.zip",
+            "sha256": "c942f06acdeba9882a46bf77489a0a255080be5fc589474b99eb004f483081f3"
+        },
+        {
             "version": "1.0.1",
             "date": "2026-12-03",
             "security": false,
