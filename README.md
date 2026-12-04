@@ -76,7 +76,7 @@
 
 ## Πληροφορίες και αναφορές ασφάλειας
 
-- Δημόσιος ιστότοπος: [synorima.com](https://synorima.com).
+- Δημόσιος ιστότοπος: [synoryma.com](https://synoryma.com).
 - Αλλαγές προϊόντος: [CHANGELOG.md](CHANGELOG.md).
 - Αναφορά ευπάθειας: ακολουθήστε το [SECURITY.md](SECURITY.md), το οποίο ορίζει το **info@synorima.com** για αυτόν τον σκοπό.
 
