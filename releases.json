@@ -2,6 +2,28 @@
     "$comment": "Public list of SYNORIMA versions. Installations read it (plain GET) to learn of a newer version; the sha256 must match the package of the private release. Notes are in Greek, in customer language.",
     "versions": [
         {
+            "version": "1.3.2",
+            "date": "2026-12-06",
+            "security": false,
+            "migrations": false,
+            "summary": "Η λίστα πελατών κατεβαίνει σε αρχείο CSV για το Excel, με τα φίλτρα που έχετε επιλέξει.",
+            "added": [
+                {
+                    "text": "Στους «Πελάτες», μενού «⋯» → «Εξαγωγή σε CSV» (διαχειριστής): κατεβαίνουν οι πελάτες των τρεχόντων φίλτρων, με υπεύθυνο, ετικέτες και κατάσταση· οι εσωτερικές σημειώσεις δεν περιλαμβάνονται. Το αρχείο ανοίγει σωστά στο ελληνικό Excel.",
+                    "audience": "staff"
+                }
+            ],
+            "improved": [
+                {
+                    "text": "Η «Εισαγωγή από CSV» δέχεται και αρχείο της «Εξαγωγής σε CSV», οπότε οι πελάτες μεταφέρονται εύκολα από έναν οργανισμό σε άλλον.",
+                    "audience": "staff"
+                }
+            ],
+            "fixed": [],
+            "package": "synorima-1.3.2.zip",
+            "sha256": "0e06adfefca4f3b278429a0982c3000aa7594f8f90eb82b6caf44aa6f6408cc3"
+        },
+        {
             "version": "1.3.1",
             "date": "2026-12-06",
             "security": false,
